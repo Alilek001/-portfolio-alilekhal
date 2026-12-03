@@ -9,7 +9,7 @@ export const rowData: RowData[] = [
   {
     colors: ["blue", "green", "orange-ish", "dark-blue"],
     widths: [30, 50, 20, 20],
-    skills: ["Docker", "JavaScript", "Linux", ""],
+    skills: ["Docker", "JavaScript", "Linux", "Angular"],
     direction: -1,
   },
   {
@@ -21,13 +21,13 @@ export const rowData: RowData[] = [
   {
     colors: ["dark-blue", "brown", "red", "light-green"],
     widths: [25, 25, 25, 25],
-    skills: ["Vue.js", "", "HTML", "Bootstrap"],
+    skills: ["Vue.js", "TypeScript", "HTML", "Bootstrap"],
     direction: -1,
   },
   {
     colors: ["pink", "cream", "black", "grey"],
     widths: [30, 40, 30, 40],
-    skills: ["PHP", "", "MySQL", ""],
+    skills: ["PHP", "", "MySQL", "PostgreSQL"],
     direction: 1,
   },
   {

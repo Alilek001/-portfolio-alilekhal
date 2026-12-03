@@ -81,7 +81,7 @@ export const dictionary: Record<Lang, Dict> = {
     htmlLang: "es",
     metaTitle: "Ali Lekhal Hanifi | Desarrollador web",
     metaDescription:
-      "Portfolio de Ali Lekhal Hanifi, desarrollador web en Valencia: Vue, Laravel, Node.js y MySQL.",
+      "Portfolio de Ali Lekhal Hanifi, desarrollador web en Valencia: Laravel, Angular, Vue, PHP, TypeScript y Docker.",
     toggleLabel: "EN",
     toggleAria: "Cambiar el idioma a inglés",
     nav: {
@@ -107,7 +107,7 @@ export const dictionary: Record<Lang, Dict> = {
       bottom: "destacados",
       aria: "Proyectos destacados (02)",
     },
-    more: { top: "Otros", bottom: "proyectos", aria: "Otros proyectos (01)" },
+    more: { top: "Otros", bottom: "proyectos", aria: "Otros proyectos (02)" },
     about: {
       top: "Un poco",
       bottom: "sobre mí",
@@ -117,7 +117,7 @@ export const dictionary: Record<Lang, Dict> = {
         "resolver problemas",
         " reales con soluciones sencillas, útiles y bien pensadas.",
       ],
-      p1: "Cuento con formación en Desarrollo de Aplicaciones Web (DAW) en el IES Serra Perenxisa y Sistemas Microinformáticos y Redes (SMR). He desarrollado proyectos reales en equipo, como la web corporativa, panel de administración y módulo de presupuestos para ProReformasValencia, además de contar con experiencia en soporte y redes.",
+      p1: "Cuento con formación en Desarrollo de Aplicaciones Web (DAW) en el IES Serra Perenxisa y Sistemas Microinformáticos y Redes (SMR). He desarrollado proyectos reales en equipo, como la web corporativa, panel de administración y módulo de presupuestos para ProReformasValencia, y por mi cuenta estoy construyendo PulseFit Pro, una plataforma para entrenadores con Angular, Laravel y Docker. También tengo experiencia en soporte y redes.",
       p2: [
         "Me enfoco en el ",
         "desarrollo limpio y funcional,",
@@ -126,7 +126,7 @@ export const dictionary: Record<Lang, Dict> = {
       p3: [
         "Disponible para incorporarme a un ",
         "equipo de desarrollo",
-        " donde aportar valor y seguir evolucionando profesionalmente. Me comunico con fluidez tanto en español como en inglés.",
+        " donde aportar valor y seguir evolucionando profesionalmente. Hablo español, inglés y árabe.",
       ],
       downloadCv: "Descargar CV",
     },
@@ -161,6 +161,24 @@ export const dictionary: Record<Lang, Dict> = {
     },
     project: { technologies: "Tecnologías", visit: "Visitar:" },
     projects: {
+      "pulsefit-pro": {
+        imageAlt: "Panel «Hoy» de PulseFit Pro con los clientes que necesitan atención",
+        projectType: "Proyecto personal (SaaS)",
+        description:
+          "PulseFit Pro es una plataforma para entrenadores personales: en una sola pantalla ven qué clientes necesitan atención hoy (sin entrenar, posibles lesiones, mala recuperación o cuotas pendientes), sus check-ins semanales, programas, mensajes y cobros.",
+        descriptionTwo:
+          "La API está hecha con Laravel 13 y PHP 8.4 sobre PostgreSQL, con autenticación por token (Sanctum), roles y datos aislados por entrenador. El frontend es una SPA en Angular con TypeScript, signals, rutas protegidas y gráficas con ECharts. Todo el proyecto tiene tests (PHPUnit y Vitest) y un pipeline de integración continua en GitHub Actions.",
+        descriptionThree:
+          "Se puede probar con un solo comando: Docker Compose levanta la base de datos, la API y el frontend detrás de Nginx con cabeceras de seguridad, y carga entrenadores y clientes de ejemplo.",
+        cardType: "Proyecto personal",
+        cardDescription:
+          "Plataforma para entrenadores personales con Angular, Laravel y PostgreSQL: seguimiento de clientes, avisos, check-ins y cobros. Con tests, CI y demo en Docker.",
+        moreType: "Proyecto personal",
+        moreDescription: "SaaS para entrenadores con Angular y Laravel.",
+        pageTitle: "PulseFit Pro - Plataforma para entrenadores | Ali Lekhal",
+        pageDescription:
+          "Plataforma para entrenadores personales con Angular, Laravel, PostgreSQL y Docker, desarrollada por Ali Lekhal.",
+      },
       proreformas: {
         imageAlt: "Portada del proyecto ProReformasValencia",
         projectType: "Prácticas",
@@ -179,32 +197,35 @@ export const dictionary: Record<Lang, Dict> = {
         pageDescription:
           "Web corporativa con panel de administración y módulo de presupuestos, desarrollada en equipo durante mis prácticas como desarrollador web.",
       },
-      pulsefit: {
-        imageAlt: "Portada del proyecto PulseFit",
-        projectType: "Full-stack (En desarrollo)",
-        description:
-          "PulseFit es una aplicación web full-stack en desarrollo, orientada a la gestión fitness y entrenamientos, con frontend en Vue 3 y Tailwind CSS y backend en Laravel (Laravel Breeze) sobre MySQL.",
-        cardType: "En desarrollo",
-        cardDescription:
-          "Aplicación web full-stack con Vue 3 y Tailwind CSS en el frontend, y Laravel con MySQL en el backend (en desarrollo).",
-        moreType: "En desarrollo",
-        moreDescription: "Aplicación web full-stack con Vue 3 y Laravel.",
-        pageTitle: "PulseFit - Aplicación web full-stack | Ali Lekhal",
-        pageDescription:
-          "Aplicación web full-stack con Vue 3, Tailwind CSS, Laravel y MySQL, desarrollada por Ali Lekhal.",
-      },
       "hotel-api": {
-        imageAlt: "Portada del proyecto API Hotel",
-        projectType: "Backend (En desarrollo)",
+        imageAlt: "Panel de reservas de Hotel API",
+        projectType: "Backend · Proyecto de clase",
         description:
-          "API REST de un hotel desarrollada con Laravel y PHP. Arquitectura backend modular para gestión de reservas, actualmente en desarrollo en local.",
-        cardType: "En desarrollo",
-        cardDescription: "API REST de reservas y gestión hotelera desarrollada con Laravel.",
-        moreType: "En desarrollo",
-        moreDescription: "API REST con Laravel y PHP.",
-        pageTitle: "API Hotel - API REST con Laravel | Ali Lekhal",
+          "API REST para gestionar las reservas de un hotel, escrita en PHP 8 sin framework, con PDO y MariaDB.",
+        descriptionTwo:
+          "Incluye login con token (Bearer), endpoints para crear, consultar, modificar y cancelar reservas, y una interfaz web para ver las reservas, buscar habitaciones libres por fechas y reservar.",
+        cardType: "Backend",
+        cardDescription: "API REST de reservas de hotel en PHP con PDO, MariaDB y autenticación por token.",
+        moreType: "Backend",
+        moreDescription: "API REST en PHP con PDO y MariaDB.",
+        pageTitle: "Hotel API - API REST en PHP | Ali Lekhal",
         pageDescription:
-          "API REST de un hotel desarrollada con Laravel por Ali Lekhal.",
+          "API REST de reservas de hotel en PHP 8 con PDO y MariaDB, desarrollada por Ali Lekhal.",
+      },
+      merienda: {
+        imageAlt: "Pantalla de inicio del juego Merienda Navideña 2025",
+        projectType: "Frontend · En equipo",
+        description:
+          "Mini juego web hecho en equipo para la merienda de Navidad del instituto: los compañeros descubren el menú resolviendo adivinanzas.",
+        descriptionTwo:
+          "Hecho solo con HTML, CSS y JavaScript, sin librerías: varias pantallas, comprobación de respuestas y animaciones de luces y nieve.",
+        cardType: "Frontend",
+        cardDescription: "Juego de adivinanzas en HTML, CSS y JavaScript, hecho en equipo.",
+        moreType: "Frontend",
+        moreDescription: "Juego web en HTML, CSS y JavaScript.",
+        pageTitle: "Merienda Navideña 2025 - Juego web | Ali Lekhal",
+        pageDescription:
+          "Juego de adivinanzas hecho en equipo con HTML, CSS y JavaScript.",
       },
     },
   },
@@ -213,7 +234,7 @@ export const dictionary: Record<Lang, Dict> = {
     htmlLang: "en",
     metaTitle: "Ali Lekhal Hanifi | Web Developer",
     metaDescription:
-      "Portfolio of Ali Lekhal Hanifi, web developer in Valencia, Spain: Vue, Laravel, Node.js and MySQL.",
+      "Portfolio of Ali Lekhal Hanifi, web developer in Valencia, Spain: Laravel, Angular, Vue, PHP, TypeScript and Docker.",
     toggleLabel: "ES",
     toggleAria: "Switch the language to Spanish",
     nav: {
@@ -239,7 +260,7 @@ export const dictionary: Record<Lang, Dict> = {
       bottom: "projects",
       aria: "Featured projects (02)",
     },
-    more: { top: "More", bottom: "projects", aria: "More projects (01)" },
+    more: { top: "More", bottom: "projects", aria: "More projects (02)" },
     about: {
       top: "A little",
       bottom: "about me",
@@ -249,7 +270,7 @@ export const dictionary: Record<Lang, Dict> = {
         "solving real problems",
         " with simple, useful, and well-thought-out solutions.",
       ],
-      p1: "I have a solid background in Web Application Development (DAW) and IT Systems and Networks (SMR). I have collaborated on real-world projects, including a full corporate platform, admin panel, and quotation module for ProReformasValencia, alongside practical IT systems experience.",
+      p1: "I have a solid background in Web Application Development (DAW) and IT Systems and Networks (SMR). I have collaborated on real-world projects, including a full corporate platform, admin panel, and quotation module for ProReformasValencia, and on my own I am building PulseFit Pro, a platform for personal trainers with Angular, Laravel and Docker. I also have hands-on IT support and networking experience.",
       p2: [
         "I focus on ",
         "clean, functional development,",
@@ -258,7 +279,7 @@ export const dictionary: Record<Lang, Dict> = {
       p3: [
         "Available to join a ",
         "development team",
-        " where I can contribute and continue evolving professionally. I communicate fluently in both English and Spanish.",
+        " where I can contribute and continue evolving professionally. I speak Spanish, English and Arabic.",
       ],
       downloadCv: "Download CV",
     },
@@ -293,6 +314,24 @@ export const dictionary: Record<Lang, Dict> = {
     },
     project: { technologies: "Technologies", visit: "Visit:" },
     projects: {
+      "pulsefit-pro": {
+        imageAlt: "PulseFit Pro «Today» dashboard showing the clients that need attention",
+        projectType: "Personal project (SaaS)",
+        description:
+          "PulseFit Pro is a platform for personal trainers: on a single screen they see which clients need attention today (no recent training, possible injuries, poor recovery or unpaid fees), plus their weekly check-ins, programs, messages and payments.",
+        descriptionTwo:
+          "The API is built with Laravel 13 and PHP 8.4 on PostgreSQL, with token authentication (Sanctum), roles and per-trainer data isolation. The frontend is an Angular SPA in TypeScript with signals, guarded routes and ECharts charts. The whole project is tested (PHPUnit and Vitest) and runs a continuous integration pipeline on GitHub Actions.",
+        descriptionThree:
+          "It can be tried with a single command: Docker Compose starts the database, the API and the frontend behind Nginx with security headers, and loads sample trainers and clients.",
+        cardType: "Personal project",
+        cardDescription:
+          "Platform for personal trainers built with Angular, Laravel and PostgreSQL: client tracking, alerts, check-ins and payments. Tested, with CI and a Docker demo.",
+        moreType: "Personal project",
+        moreDescription: "SaaS for trainers with Angular and Laravel.",
+        pageTitle: "PulseFit Pro - Platform for trainers | Ali Lekhal",
+        pageDescription:
+          "Platform for personal trainers built with Angular, Laravel, PostgreSQL and Docker by Ali Lekhal.",
+      },
       proreformas: {
         imageAlt: "Cover of the ProReformasValencia project",
         projectType: "Internship",
@@ -311,31 +350,33 @@ export const dictionary: Record<Lang, Dict> = {
         pageDescription:
           "Corporate website with an admin panel and quotation module, built as a team during my internship as a web developer.",
       },
-      pulsefit: {
-        imageAlt: "Cover of the PulseFit project",
-        projectType: "Full-stack (In progress)",
-        description:
-          "PulseFit is a full-stack web application currently in development, focused on fitness tracking, with a Vue 3 and Tailwind CSS frontend and a Laravel backend (with Laravel Breeze) on MySQL.",
-        cardType: "In progress",
-        cardDescription:
-          "Full-stack web application with Vue 3 and Tailwind CSS on the frontend, and Laravel with MySQL on the backend (in development).",
-        moreType: "In progress",
-        moreDescription: "Full-stack web application with Vue 3 and Laravel.",
-        pageTitle: "PulseFit - Full-stack web application | Ali Lekhal",
-        pageDescription:
-          "Full-stack web application with Vue 3, Tailwind CSS, Laravel and MySQL, built by Ali Lekhal.",
-      },
       "hotel-api": {
-        imageAlt: "Cover of the Hotel API project",
-        projectType: "Backend (In progress)",
+        imageAlt: "Hotel API bookings dashboard",
+        projectType: "Backend · Coursework",
         description:
-          "REST API for hotel reservation management, built with PHP and Laravel. Modular backend architecture currently in local development.",
-        cardType: "In progress",
-        cardDescription: "REST API for hotel management, built with Laravel and PHP.",
-        moreType: "In progress",
-        moreDescription: "REST API with Laravel and PHP.",
-        pageTitle: "Hotel API - REST API with Laravel | Ali Lekhal",
-        pageDescription: "REST API for a hotel, built with Laravel by Ali Lekhal.",
+          "REST API to manage hotel bookings, written in plain PHP 8 with PDO and MariaDB.",
+        descriptionTwo:
+          "It includes token (Bearer) login, endpoints to create, read, update and cancel bookings, and a web interface to list bookings, search free rooms by date and book.",
+        cardType: "Backend",
+        cardDescription: "Hotel booking REST API in PHP with PDO, MariaDB and token authentication.",
+        moreType: "Backend",
+        moreDescription: "REST API in PHP with PDO and MariaDB.",
+        pageTitle: "Hotel API - REST API in PHP | Ali Lekhal",
+        pageDescription: "Hotel booking REST API in PHP 8 with PDO and MariaDB, built by Ali Lekhal.",
+      },
+      merienda: {
+        imageAlt: "Start screen of the Merienda Navideña 2025 game",
+        projectType: "Frontend · Team project",
+        description:
+          "Small web game built as a team for our school's Christmas snack: classmates discover the menu by solving riddles.",
+        descriptionTwo:
+          "Built with plain HTML, CSS and JavaScript, no libraries: several screens, answer checking and animated lights and snow.",
+        cardType: "Frontend",
+        cardDescription: "Riddle game in HTML, CSS and JavaScript, built as a team.",
+        moreType: "Frontend",
+        moreDescription: "Web game in HTML, CSS and JavaScript.",
+        pageTitle: "Merienda Navideña 2025 - Web game | Ali Lekhal",
+        pageDescription: "Riddle game built as a team with HTML, CSS and JavaScript.",
       },
     },
   },

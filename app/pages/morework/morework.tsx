@@ -44,7 +44,7 @@ export const MoreWork: React.FC<MoreWorkProps> = ({ id }) => {
             <span className={styles.more__word}>{t.more.top}</span>
             <div className={styles.flex}>
               <div className={styles.projects__word}>{t.more.bottom}</div>
-              <span className={styles.more__amount}>(01)</span>
+              <span className={styles.more__amount}>(02)</span>
             </div>
           </h1>
         </BlurReveal>

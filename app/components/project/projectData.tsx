@@ -15,30 +15,60 @@ export interface ProjectData {
   projectLinkName?: string;
 }
 
-// Para añadir un vídeo demo: copia el .mp4 a /public/videos y pon aquí
-// videoSrc: "/videos/nombre.mp4". Para añadir un enlace a la web o al
-// repositorio: projectLink + projectLinkName.
+// Los dos primeros proyectos salen en "Proyectos destacados" y el resto en
+// "Otros proyectos". Para añadir un vídeo demo: copia el .mp4 a /public/videos
+// y pon aquí videoSrc: "/videos/nombre.mp4". Para añadir un enlace a la web o
+// al repositorio: projectLink + projectLinkName.
 export const projects: ProjectData[] = [
+  {
+    id: "pulsefit-pro",
+    imageSrc: "/images/pulsefit-pro.webp",
+    imageSrcTwo: "/images/pulsefit-pro-2.webp",
+    cardNumber: "01",
+    projectTitle: "PulseFit Pro",
+    languages: [
+      "Angular",
+      "TypeScript",
+      "Laravel",
+      "PHP",
+      "PostgreSQL",
+      "Docker",
+      "Nginx",
+      "GitHub Actions",
+      "PHPUnit / Vitest",
+    ],
+    projectDate: "2026",
+    projectLink: "https://github.com/Alilek001/pulsefit-pro",
+    projectLinkName: "github.com/Alilek001/pulsefit-pro",
+  },
   {
     id: "proreformas",
     imageSrc: "/images/proreformas.webp",
-    cardNumber: "01",
+    cardNumber: "02",
     projectTitle: "ProReformasValencia",
     languages: ["HTML", "Tailwind CSS", "Vue.js", "Laravel", "Node.js", "MySQL"],
     projectDate: "2026",
-  },
-  {
-    id: "pulsefit",
-    imageSrc: "/images/pulsefit.webp",
-    cardNumber: "02",
-    projectTitle: "PulseFit",
-    languages: ["Vue 3", "Tailwind CSS", "Laravel", "Laravel Breeze", "MySQL"],
+    projectLink: "https://github.com/Alilek001/Pro-Reformas-Valencia",
+    projectLinkName: "github.com/Alilek001/Pro-Reformas-Valencia",
   },
   {
     id: "hotel-api",
     imageSrc: "/images/hotel-api.webp",
     cardNumber: "03",
-    projectTitle: "API Hotel",
-    languages: ["PHP", "Laravel", "API REST"],
+    projectTitle: "Hotel API",
+    languages: ["PHP 8", "PDO", "MariaDB", "API REST", "HTML", "CSS"],
+    projectDate: "2026",
+    projectLink: "https://github.com/Alilek001/RESTful-API-Hotel",
+    projectLinkName: "github.com/Alilek001/RESTful-API-Hotel",
+  },
+  {
+    id: "merienda",
+    imageSrc: "/images/merienda.webp",
+    cardNumber: "04",
+    projectTitle: "Merienda Navideña",
+    languages: ["HTML", "CSS", "JavaScript"],
+    projectDate: "2025",
+    projectLink: "https://github.com/Alilek001/Minda-Pablo-Ali",
+    projectLinkName: "github.com/Alilek001/Minda-Pablo-Ali",
   },
 ];
