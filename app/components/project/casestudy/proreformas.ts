@@ -5,7 +5,7 @@ import type { CaseStudyContent } from "./types";
 // Las capturas son de la versión estática (primera fase del proyecto).
 
 const IMG = "/images/proreformas";
-const CODE = "https://github.com/Alilek001/Pro-Reformas-Valencia";
+const CODE = "https://github.com/Alilek001/ProReformasVLC";
 
 export const proreformas: Record<Lang, CaseStudyContent> = {
   es: {

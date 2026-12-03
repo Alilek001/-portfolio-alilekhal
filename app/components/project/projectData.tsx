@@ -51,8 +51,8 @@ export const projects: ProjectData[] = [
     projectTitle: "ProReformasValencia",
     languages: ["HTML", "Tailwind CSS", "Vue.js", "Laravel", "Node.js", "MySQL"],
     projectDate: "2026",
-    projectLink: "https://github.com/Alilek001/Pro-Reformas-Valencia",
-    projectLinkName: "github.com/Alilek001/Pro-Reformas-Valencia",
+    projectLink: "https://github.com/Alilek001/ProReformasVLC",
+    projectLinkName: "github.com/Alilek001/ProReformasVLC",
   },
   {
     id: "hotel-api",
