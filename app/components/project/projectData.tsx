@@ -13,6 +13,8 @@ export interface ProjectData {
   projectDate?: string;
   projectLink?: Url;
   projectLinkName?: string;
+  /** Demo en vivo (se muestra como «Probar la demo»). */
+  demoLink?: string;
 }
 
 // Los dos primeros proyectos salen en "Proyectos destacados" y el resto en
@@ -38,6 +40,7 @@ export const projects: ProjectData[] = [
       "PHPUnit / Vitest",
     ],
     projectDate: "2026",
+    demoLink: "https://alilek001.github.io/pulsefit-pro/",
     projectLink: "https://github.com/Alilek001/pulsefit-pro",
     projectLinkName: "github.com/Alilek001/pulsefit-pro",
   },

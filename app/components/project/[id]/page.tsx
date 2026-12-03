@@ -107,6 +107,14 @@ const Project = () => {
           ) : null}
 
           {text.descriptionThree ? <p>{text.descriptionThree}</p> : null}
+          {project.demoLink ? (
+            <div className={styles.demo__box}>
+              <div className={styles.visit__here}>{t.project.demo}</div>
+              <a href={project.demoLink} target="_blank" rel="noopener" className={styles.project__link}>
+                {project.demoLink.replace("https://", "").replace(/\/$/, "")}
+              </a>
+            </div>
+          ) : null}
           {!project.projectLink ? null : (
             <BlurReveal isInView={isBotLinkInView} delay={0} duration={1}>
               <div className={styles.visit__here}>{t.project.visit}</div>

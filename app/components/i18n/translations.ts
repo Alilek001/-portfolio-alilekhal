@@ -72,7 +72,7 @@ export interface Dict {
     orEmail: string;
   };
   footer: { line1: string; line2: string; line3: string; by: string };
-  project: { technologies: string; visit: string };
+  project: { technologies: string; visit: string; demo: string };
   projects: Record<string, ProjectText>;
 }
 
@@ -159,7 +159,7 @@ export const dictionary: Record<Lang, Dict> = {
       line3: "No dudes en escribirme",
       by: "Desarrollo y diseño:",
     },
-    project: { technologies: "Tecnologías", visit: "Visitar:" },
+    project: { technologies: "Tecnologías", visit: "Código:", demo: "Probar la demo:" },
     projects: {
       "pulsefit-pro": {
         imageAlt: "Panel «Hoy» de PulseFit Pro con los clientes que necesitan atención",
@@ -169,7 +169,7 @@ export const dictionary: Record<Lang, Dict> = {
         descriptionTwo:
           "La API está hecha con Laravel 13 y PHP 8.4 sobre PostgreSQL, con autenticación por token (Sanctum), roles y datos aislados por entrenador. El frontend es una SPA en Angular con TypeScript, signals, rutas protegidas y gráficas con ECharts. Todo el proyecto tiene tests (PHPUnit y Vitest) y un pipeline de integración continua en GitHub Actions.",
         descriptionThree:
-          "Se puede probar con un solo comando: Docker Compose levanta la base de datos, la API y el frontend detrás de Nginx con cabeceras de seguridad, y carga entrenadores y clientes de ejemplo.",
+          "Tiene una demo pública que funciona en el navegador sin instalar nada, y también se puede levantar con un solo comando: Docker Compose levanta la base de datos, la API y el frontend detrás de Nginx con cabeceras de seguridad, y carga entrenadores y clientes de ejemplo.",
         cardType: "Proyecto personal",
         cardDescription:
           "Plataforma para entrenadores personales con Angular, Laravel y PostgreSQL: seguimiento de clientes, avisos, check-ins y cobros. Con tests, CI y demo en Docker.",
@@ -312,7 +312,7 @@ export const dictionary: Record<Lang, Dict> = {
       line3: "Feel free to send me a message",
       by: "Developed & designed by:",
     },
-    project: { technologies: "Technologies", visit: "Visit:" },
+    project: { technologies: "Technologies", visit: "Code:", demo: "Try the demo:" },
     projects: {
       "pulsefit-pro": {
         imageAlt: "PulseFit Pro «Today» dashboard showing the clients that need attention",
@@ -322,7 +322,7 @@ export const dictionary: Record<Lang, Dict> = {
         descriptionTwo:
           "The API is built with Laravel 13 and PHP 8.4 on PostgreSQL, with token authentication (Sanctum), roles and per-trainer data isolation. The frontend is an Angular SPA in TypeScript with signals, guarded routes and ECharts charts. The whole project is tested (PHPUnit and Vitest) and runs a continuous integration pipeline on GitHub Actions.",
         descriptionThree:
-          "It can be tried with a single command: Docker Compose starts the database, the API and the frontend behind Nginx with security headers, and loads sample trainers and clients.",
+          "It has a public demo that runs in the browser with nothing to install, and it can also be started with a single command: Docker Compose starts the database, the API and the frontend behind Nginx with security headers, and loads sample trainers and clients.",
         cardType: "Personal project",
         cardDescription:
           "Platform for personal trainers built with Angular, Laravel and PostgreSQL: client tracking, alerts, check-ins and payments. Tested, with CI and a Docker demo.",
