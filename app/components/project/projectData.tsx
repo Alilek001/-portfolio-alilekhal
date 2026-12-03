@@ -46,7 +46,7 @@ export const projects: ProjectData[] = [
   },
   {
     id: "proreformas",
-    imageSrc: "/images/proreformas.webp",
+    imageSrc: "/images/proreformas-cover.webp",
     cardNumber: "02",
     projectTitle: "ProReformasValencia",
     languages: ["HTML", "Tailwind CSS", "Vue.js", "Laravel", "Node.js", "MySQL"],
