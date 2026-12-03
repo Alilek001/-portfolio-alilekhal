@@ -7,11 +7,12 @@ $ink: g.$black;
 $muted: #5c5a55;
 $rule: rgba(23, 23, 23, 0.14);
 $paper: #f6f2ea;
-$violet: #4f35e8;
+$violet: var(--accent, #4f35e8);
 
 .case {
   position: relative;
   width: 100%;
+  overflow-x: clip;
   padding: 0 3rem 8rem;
   font-family: "GeneralSans-Regular", Helvetica, Arial, sans-serif;
   color: $ink;
@@ -55,6 +56,11 @@ $violet: #4f35e8;
   line-height: 0.9;
   font-size: clamp(3.5rem, 11vw, 9.5rem);
   letter-spacing: -0.01em;
+}
+
+// Nombres largos (ProReformasValencia, Merienda Navideña): algo más pequeños para que quepan
+.hero__title__long {
+  font-size: clamp(2.4rem, 7vw, 6.6rem);
 }
 
 .hero__lead {
@@ -356,6 +362,18 @@ $violet: #4f35e8;
   }
 }
 
+.feature__textonly {
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  align-items: start;
+  padding: 2.5rem 0;
+  border-top: 1px solid $rule;
+
+  @include g.tabletL {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+}
+
 .feature__intro {
   margin: 0 0 1.25rem;
   font-size: 1.15rem;
@@ -438,6 +456,28 @@ $violet: #4f35e8;
     margin: 0;
     line-height: 1.55;
     color: #2b2a27;
+  }
+}
+
+// Ejemplo de código (petición y respuesta de una API, por ejemplo)
+.code {
+  margin: 2rem 0 0;
+
+  figcaption {
+    font-size: 0.9rem;
+    color: $muted;
+    margin-bottom: 0.6rem;
+  }
+  pre {
+    margin: 0;
+    padding: 1.25rem 1.4rem;
+    background: $ink;
+    color: #f3efe6;
+    border-radius: 14px;
+    overflow-x: auto;
+    font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+    font-size: 0.88rem;
+    line-height: 1.6;
   }
 }
 

@@ -1,42 +1,7 @@
 import type { Lang } from "../../i18n";
+import type { CaseStudyContent } from "./types";
 
 // Contenido del caso de estudio de PulseFit Pro, en español e inglés.
-// La estructura es la de CaseStudyContent (ver casestudy.tsx): para añadir
-// otro caso de estudio, crea un archivo como este y regístralo en casestudy.tsx.
-
-export interface Feature {
-  title: string;
-  text: string;
-  points: string[];
-  image: string;
-  alt: string;
-}
-
-export interface CaseStudyContent {
-  lead: string;
-  facts: { label: string; value: string }[];
-  links: { demo: string; code: string; demoNote: string };
-  heroAlt: string;
-  sections: {
-    problem: { label: string; title: string; text: string[]; questions: string[] };
-    idea: { label: string; title: string; text: string; rules: { name: string; rule: string }[]; note: string };
-    features: { label: string; title: string; items: Feature[] };
-    architecture: {
-      label: string;
-      title: string;
-      text: string;
-      flow: { name: string; detail: string }[];
-      stack: { group: string; items: string }[];
-    };
-    decisions: { label: string; title: string; items: { decision: string; why: string }[] };
-    security: { label: string; title: string; items: string[] };
-    quality: { label: string; title: string; stats: { value: string; label: string }[]; text: string };
-    learned: { label: string; title: string; items: string[] };
-    next: { label: string; title: string; items: string[] };
-    cta: { title: string; text: string };
-  };
-  ui: { demo: string; code: string; try: string };
-}
 
 const IMG = "/images/pulsefit-pro";
 
@@ -55,7 +20,7 @@ export const pulsefitPro: Record<Lang, CaseStudyContent> = {
       code: "https://github.com/Alilek001/pulsefit-pro",
       demoNote: "Funciona en el navegador, sin instalar nada ni registrarse. Entra como una de las entrenadoras de ejemplo.",
     },
-    heroAlt: "Pantalla «Hoy» de PulseFit Pro: resumen del día, clientes que necesitan atención y cobros del mes",
+    hero: { image: `${IMG}/today.webp`, alt: "Pantalla «Hoy» de PulseFit Pro: resumen del día, clientes que necesitan atención y cobros del mes", accent: "#4f35e8" },
     sections: {
       problem: {
         label: "El problema",
@@ -246,10 +211,11 @@ export const pulsefitPro: Record<Lang, CaseStudyContent> = {
       },
       cta: {
         title: "Pruébalo tú mismo",
+        image: `${IMG}/login.webp`,
         text: "La demo tiene tres entrenadoras de ejemplo con clientes, programas, mensajes y cobros. Puedes revisar check-ins, crear programas o marcar cuotas como pagadas.",
       },
     },
-    ui: { demo: "Probar la demo", code: "Ver el código", try: "Probar la demo" },
+    ui: { demo: "Probar la demo", code: "Ver el código" },
   },
 
   en: {
@@ -266,7 +232,7 @@ export const pulsefitPro: Record<Lang, CaseStudyContent> = {
       code: "https://github.com/Alilek001/pulsefit-pro",
       demoNote: "Runs in the browser, with nothing to install and no sign-up. Log in as one of the sample trainers.",
     },
-    heroAlt: "PulseFit Pro «Today» screen: daily summary, clients who need attention and this month's payments",
+    hero: { image: `${IMG}/today.webp`, alt: "PulseFit Pro «Today» screen: daily summary, clients who need attention and this month's payments", accent: "#4f35e8" },
     sections: {
       problem: {
         label: "The problem",
@@ -457,9 +423,10 @@ export const pulsefitPro: Record<Lang, CaseStudyContent> = {
       },
       cta: {
         title: "Try it yourself",
+        image: `${IMG}/login.webp`,
         text: "The demo has three sample trainers with clients, programs, messages and payments. You can review check-ins, create programs or mark fees as paid.",
       },
     },
-    ui: { demo: "Try the demo", code: "View the code", try: "Try the demo" },
+    ui: { demo: "Try the demo", code: "View the code" },
   },
 };
