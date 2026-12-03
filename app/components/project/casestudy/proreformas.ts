@@ -13,7 +13,7 @@ export const proreformas: Record<Lang, CaseStudyContent> = {
       "Web corporativa para una empresa de reformas de Valencia, hecha en equipo durante mis prácticas: web pública con servicios y proyectos, presupuestos online y un panel de administración para gestionarlo todo.",
     facts: [
       { label: "Tipo", value: "Prácticas en empresa · En equipo" },
-      { label: "Mi papel", value: "Interfaz, panel de administración y módulo de presupuestos" },
+      { label: "Mi papel", value: "Diseño, sección de Proyectos y trabajo en el panel y los presupuestos" },
       { label: "Fechas", value: "Mar. – jun. 2026" },
       { label: "Estado", value: "Presentado al cliente" },
     ],
@@ -37,11 +37,12 @@ export const proreformas: Record<Lang, CaseStudyContent> = {
       role: {
         label: "Mi parte",
         title: "Qué hice yo en el equipo",
-        text: "Fue un trabajo en equipo. Mis tareas principales:",
+        text: "Lo desarrollamos entre dos: Minda Huang y yo. Mi parte:",
         items: [
-          "Diseñé y maqueté la interfaz con Vue y Tailwind CSS: una web clara, moderna y adaptada al móvil.",
-          "Implementé el panel de administración con Laravel para gestionar los contenidos y las solicitudes de clientes.",
-          "Desarrollé el módulo de presupuestos y lo presenté al cliente, que lo valoró muy positivamente.",
+          "Analicé la web anterior de la empresa y detecté lo que había que mejorar.",
+          "Diseñé y maqueté la primera versión de la web con HTML y Tailwind CSS, la base del diseño final.",
+          "Desarrollé la sección de Proyectos: álbumes de fotos por categoría, en la web pública (Vue) y en el panel de administración (Laravel).",
+          "Trabajé con Minda en el panel de administración y en el módulo de presupuestos, que presentamos al cliente y valoró muy positivamente.",
         ],
       },
       features: {
@@ -104,7 +105,7 @@ export const proreformas: Record<Lang, CaseStudyContent> = {
         ],
         stack: [
           { group: "Frontend", items: "Vue 3, Vue Router, Tailwind CSS, Vite" },
-          { group: "Backend", items: "PHP 8.3, Laravel 13, Eloquent" },
+          { group: "Backend", items: "PHP 8.4, Laravel 13, Eloquent" },
           { group: "Datos", items: "MySQL, con SQLite para desarrollo; migraciones y seeders" },
           { group: "Primera fase", items: "HTML y Tailwind CSS, preparada para publicarse en Netlify" },
         ],
@@ -164,7 +165,7 @@ export const proreformas: Record<Lang, CaseStudyContent> = {
       "A corporate website for a renovation company in Valencia, built as a team during my internship: a public site with services and projects, online quotes and an admin panel to manage everything.",
     facts: [
       { label: "Type", value: "Internship · Team project" },
-      { label: "My role", value: "Interface, admin panel and quotes module" },
+      { label: "My role", value: "Design, Projects section and work on the panel and quotes" },
       { label: "Dates", value: "Mar – Jun 2026" },
       { label: "Status", value: "Presented to the client" },
     ],
@@ -188,11 +189,12 @@ export const proreformas: Record<Lang, CaseStudyContent> = {
       role: {
         label: "My part",
         title: "What I did in the team",
-        text: "It was a team project. My main tasks:",
+        text: "Two of us built it: Minda Huang and me. My part:",
         items: [
-          "Designed and built the interface with Vue and Tailwind CSS: a clear, modern, mobile-friendly site.",
-          "Implemented the admin panel with Laravel to manage content and client requests.",
-          "Developed the quotes module and presented it to the client, who rated it very positively.",
+          "Analysed the company's old website and identified what needed improving.",
+          "Designed and built the first version of the site in HTML and Tailwind CSS, the basis of the final design.",
+          "Developed the Projects section: photo albums by category, on the public site (Vue) and in the admin panel (Laravel).",
+          "Worked with Minda on the admin panel and the quotes module, which we presented to the client and they rated very positively.",
         ],
       },
       features: {
@@ -255,7 +257,7 @@ export const proreformas: Record<Lang, CaseStudyContent> = {
         ],
         stack: [
           { group: "Frontend", items: "Vue 3, Vue Router, Tailwind CSS, Vite" },
-          { group: "Backend", items: "PHP 8.3, Laravel 13, Eloquent" },
+          { group: "Backend", items: "PHP 8.4, Laravel 13, Eloquent" },
           { group: "Data", items: "MySQL, with SQLite for development; migrations and seeders" },
           { group: "First phase", items: "HTML and Tailwind CSS, ready to publish on Netlify" },
         ],

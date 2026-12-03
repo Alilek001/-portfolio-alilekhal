@@ -185,9 +185,9 @@ export const dictionary: Record<Lang, Dict> = {
         description:
           "Desarrollo en equipo de una web corporativa completa para ProReformasValencia, desde el diseño hasta el panel de administración.",
         descriptionTwo:
-          "Diseñé y maqueté la interfaz con HTML, Tailwind CSS y Vue, logrando una web clara, moderna y adaptable. Implementé el panel de administración con Laravel, Node.js y MySQL para gestionar contenidos y solicitudes de clientes.",
+          "Diseñé y maqueté la primera versión con HTML y Tailwind CSS y desarrollé la sección de Proyectos (álbumes por categoría) en la web con Vue y en el panel con Laravel.",
         descriptionThree:
-          "Desarrollé y presenté un módulo de presupuestos que mejoró la gestión de solicitudes y recibió una valoración muy positiva del cliente.",
+          "Junto a mi compañera trabajé en el panel de administración y en el módulo de presupuestos, que presentamos al cliente y valoró muy positivamente.",
         cardType: "Prácticas",
         cardDescription:
           "Web corporativa completa desarrollada en equipo, con panel de administración y un módulo de presupuestos valorado muy positivamente por el cliente.",
@@ -338,9 +338,9 @@ export const dictionary: Record<Lang, Dict> = {
         description:
           "Team development of a complete corporate website for ProReformasValencia, from the design to the admin panel.",
         descriptionTwo:
-          "I designed and built the interface with HTML, Tailwind CSS and Vue, delivering a clear, modern and responsive website. I implemented the admin panel with Laravel, Node.js and MySQL to manage content and client requests.",
+          "I designed and built the first version in HTML and Tailwind CSS and developed the Projects section (albums by category) on the Vue site and in the Laravel panel.",
         descriptionThree:
-          "I developed and presented a quotation module that improved request management and received very positive feedback from the client.",
+          "Together with my teammate I worked on the admin panel and the quotes module, which we presented to the client and they rated very positively.",
         cardType: "Internship",
         cardDescription:
           "Complete corporate website built as a team, with an admin panel and a quotation module the client rated very highly.",
