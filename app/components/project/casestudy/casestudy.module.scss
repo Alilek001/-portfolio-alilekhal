@@ -1,0 +1,573 @@
+@use "../../../scss/globals.scss" as g;
+
+// Caso de estudio: misma voz que el resto del portfolio (Brown-Sugar para títulos,
+// GeneralSans para el texto, fondo crema con grano) pero pensado para leerse de arriba abajo.
+
+$ink: g.$black;
+$muted: #5c5a55;
+$rule: rgba(23, 23, 23, 0.14);
+$paper: #f6f2ea;
+$violet: #4f35e8;
+
+.case {
+  position: relative;
+  width: 100%;
+  padding: 0 3rem 8rem;
+  font-family: "GeneralSans-Regular", Helvetica, Arial, sans-serif;
+  color: $ink;
+
+  @include g.mobileL {
+    padding: 0 1.25rem 5rem;
+  }
+}
+
+.noise {
+  position: fixed;
+  inset: 0;
+  opacity: 0.1;
+  pointer-events: none;
+  background-image: url("/images/figmanoisegrey.png");
+  z-index: 0;
+}
+
+.inner {
+  position: relative;
+  z-index: 1;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+// ---------- Portada ----------
+.hero {
+  min-height: 82vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: 6rem;
+  gap: 2rem;
+}
+
+.hero__title {
+  margin: 0;
+  font-family: "Brown-Sugar", serif;
+  font-weight: normal;
+  text-transform: uppercase;
+  line-height: 0.9;
+  font-size: clamp(3.5rem, 11vw, 9.5rem);
+  letter-spacing: -0.01em;
+}
+
+.hero__lead {
+  margin: 0;
+  max-width: 34ch;
+  font-size: clamp(1.25rem, 2.2vw, 1.9rem);
+  line-height: 1.35;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 1rem 0 0;
+  padding-top: 1.5rem;
+  border-top: 1px solid $rule;
+
+  dt {
+    font-size: 0.8rem;
+    color: $muted;
+    margin-bottom: 0.4rem;
+  }
+  dd {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  @include g.tabletM {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.hero__note {
+  margin: -0.75rem 0 0;
+  font-size: 0.9rem;
+  color: $muted;
+}
+
+// ---------- Botones ----------
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.links__center {
+  justify-content: center;
+}
+
+%btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.95rem 1.6rem;
+  border-radius: 2em;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+
+  &:hover {
+    transform: translateY(-1px);
+  }
+  &:focus-visible {
+    outline: 2px solid $violet;
+    outline-offset: 3px;
+  }
+}
+.btn__primary {
+  @extend %btn;
+  background: $ink;
+  color: g.$white;
+  &:hover {
+    background: g.$dark-grey;
+  }
+}
+.btn__ghost {
+  @extend %btn;
+  color: $ink;
+  border: 1px solid $ink;
+  &:hover {
+    background: $ink;
+    color: g.$white;
+  }
+}
+
+// ---------- Capturas ----------
+%shot {
+  margin: 0;
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 14px;
+    box-shadow: 0 30px 60px -20px rgba(23, 23, 23, 0.35), 0 2px 6px rgba(23, 23, 23, 0.08);
+  }
+}
+
+.shot__hero {
+  @extend %shot;
+  margin: 0 0 8rem;
+  padding: clamp(1rem, 4vw, 3.5rem);
+  background: $violet;
+  border-radius: 22px;
+
+  @include g.mobileL {
+    margin-bottom: 5rem;
+  }
+}
+
+// ---------- Secciones ----------
+.section {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 2.5rem;
+  padding: 4.5rem 0;
+  border-top: 1px solid $rule;
+
+  @include g.tabletL {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 3rem 0;
+  }
+}
+
+.section__label {
+  font-family: "Brown-Sugar", serif;
+  text-transform: uppercase;
+  font-size: 1.15rem;
+  line-height: 1.1;
+  align-self: start;
+  padding-top: 0.6rem;
+
+  @include g.tabletL {
+    padding-top: 0;
+    font-size: 1rem;
+  }
+}
+
+.section__body {
+  max-width: 760px;
+}
+
+.section__title {
+  margin: 0 0 1.5rem;
+  font-weight: normal;
+  font-size: clamp(1.7rem, 3vw, 2.6rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+.p {
+  margin: 0 0 1.1rem;
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: #2b2a27;
+  max-width: 64ch;
+}
+
+.note {
+  margin: 1.5rem 0 0;
+  font-size: 1rem;
+  line-height: 1.55;
+  color: $muted;
+  max-width: 64ch;
+}
+
+// Preguntas del problema
+.questions {
+  list-style: none;
+  margin: 2rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+
+  li {
+    background: $paper;
+    border-radius: 14px;
+    padding: 1.1rem 1.25rem;
+    font-size: 1.1rem;
+    line-height: 1.35;
+  }
+
+  @include g.mobileL {
+    grid-template-columns: 1fr;
+  }
+}
+
+// Reglas de los avisos (orden = prioridad)
+.rules {
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  counter-reset: rule;
+  border-top: 1px solid $rule;
+
+  li {
+    counter-increment: rule;
+    display: grid;
+    grid-template-columns: 2.5rem 11rem minmax(0, 1fr);
+    gap: 1rem;
+    align-items: baseline;
+    padding: 1.1rem 0;
+    border-bottom: 1px solid $rule;
+
+    &::before {
+      content: counter(rule);
+      font-family: "Brown-Sugar", serif;
+      font-size: 1.6rem;
+      line-height: 1;
+    }
+    strong {
+      font-weight: 600;
+    }
+    span {
+      color: #2b2a27;
+      line-height: 1.5;
+    }
+
+    @include g.mobileL {
+      grid-template-columns: 2rem minmax(0, 1fr);
+      span {
+        grid-column: 2;
+      }
+    }
+  }
+}
+
+// ---------- Funcionalidades ----------
+.features {
+  border-top: 1px solid $rule;
+
+  > .section {
+    border-top: 0;
+    padding-bottom: 1rem;
+  }
+}
+
+.feature {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 3.5rem;
+  align-items: center;
+  padding: 3.5rem 0;
+
+  @include g.tabletL {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 2.5rem 0;
+  }
+}
+
+.feature__flip {
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  .feature__text {
+    order: 2;
+  }
+
+  @include g.tabletL {
+    grid-template-columns: 1fr;
+    .feature__text {
+      order: 0;
+    }
+  }
+}
+
+.feature__text {
+  h3 {
+    margin: 0 0 0.4rem;
+    font-family: "Brown-Sugar", serif;
+    font-weight: normal;
+    text-transform: uppercase;
+    font-size: clamp(1.9rem, 3.2vw, 2.8rem);
+    line-height: 1;
+  }
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 0.8rem;
+  }
+  li {
+    position: relative;
+    padding-left: 1.4rem;
+    line-height: 1.55;
+    color: #2b2a27;
+
+    &::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.62em;
+      width: 0.55rem;
+      height: 0.55rem;
+      border-radius: 50%;
+      background: $violet;
+    }
+  }
+}
+
+.feature__intro {
+  margin: 0 0 1.25rem;
+  font-size: 1.15rem;
+  color: $muted;
+}
+
+.feature__shot {
+  @extend %shot;
+}
+
+// ---------- Arquitectura ----------
+.flow {
+  list-style: none;
+  margin: 2rem 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.75rem;
+
+  li {
+    position: relative;
+    background: $paper;
+    border-radius: 14px;
+    padding: 1.1rem 1rem;
+    display: grid;
+    gap: 0.3rem;
+
+    strong {
+      font-weight: 600;
+    }
+    span {
+      font-size: 0.9rem;
+      color: $muted;
+    }
+
+    &:not(:last-child)::after {
+      content: "→";
+      position: absolute;
+      right: -1.35rem;
+      top: 50%;
+      transform: translateY(-50%);
+      color: $muted;
+    }
+  }
+
+  @include g.tabletM {
+    grid-template-columns: 1fr;
+    gap: 1.6rem;
+    li:not(:last-child)::after {
+      content: "↓";
+      right: auto;
+      left: 1.1rem;
+      top: auto;
+      bottom: -1.45rem;
+      transform: none;
+    }
+  }
+}
+
+.stack {
+  margin: 0;
+  border-top: 1px solid $rule;
+
+  > div {
+    display: grid;
+    grid-template-columns: 10rem minmax(0, 1fr);
+    gap: 1rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid $rule;
+
+    @include g.mobileL {
+      grid-template-columns: 1fr;
+      gap: 0.3rem;
+    }
+  }
+  dt {
+    font-weight: 600;
+  }
+  dd {
+    margin: 0;
+    line-height: 1.55;
+    color: #2b2a27;
+  }
+}
+
+// ---------- Decisiones ----------
+.decisions {
+  display: grid;
+  gap: 0;
+  border-top: 1px solid $rule;
+
+  > div {
+    padding: 1.4rem 0;
+    border-bottom: 1px solid $rule;
+  }
+  h3 {
+    margin: 0 0 0.5rem;
+    font-weight: 600;
+    font-size: 1.15rem;
+    line-height: 1.4;
+  }
+  p {
+    margin: 0;
+    line-height: 1.6;
+    color: #2b2a27;
+  }
+}
+
+// ---------- Listas ----------
+.checklist,
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+
+  li {
+    position: relative;
+    padding-left: 2rem;
+    line-height: 1.6;
+    font-size: 1.05rem;
+    color: #2b2a27;
+  }
+}
+
+.checklist li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.3em;
+  width: 1.1rem;
+  height: 1.1rem;
+  border-radius: 50%;
+  background: $ink
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")
+    center / 75% no-repeat;
+}
+
+.list li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: $muted;
+}
+
+// ---------- Calidad ----------
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0 0 2rem;
+
+  > div {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: flex-end;
+    gap: 0.4rem;
+    background: $paper;
+    border-radius: 14px;
+    padding: 1.25rem;
+  }
+  dd {
+    margin: 0;
+    font-family: "Brown-Sugar", serif;
+    font-size: 3.2rem;
+    line-height: 1;
+  }
+  dt {
+    color: $muted;
+    line-height: 1.4;
+    font-size: 0.95rem;
+  }
+
+  @include g.mobileL {
+    grid-template-columns: 1fr;
+  }
+}
+
+// ---------- Cierre ----------
+.cta {
+  margin-top: 2rem;
+  padding: 5rem 0 0;
+  border-top: 1px solid $rule;
+  text-align: center;
+
+  h2 {
+    margin: 0 0 1rem;
+    font-family: "Brown-Sugar", serif;
+    font-weight: normal;
+    text-transform: uppercase;
+    font-size: clamp(2.6rem, 7vw, 6rem);
+    line-height: 0.95;
+  }
+  > p {
+    margin: 0 auto 3rem;
+    max-width: 52ch;
+    font-size: 1.15rem;
+    line-height: 1.6;
+    color: #2b2a27;
+  }
+}
+
+.cta__shot {
+  @extend %shot;
+  max-width: 900px;
+  margin: 0 auto 3rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn__primary,
+  .btn__ghost {
+    transition: none;
+  }
+}

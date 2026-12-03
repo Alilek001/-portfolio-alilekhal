@@ -8,6 +8,7 @@ import { useInView } from "framer-motion";
 import { useMediaQuery } from "../../hooks";
 import { useRef } from "react";
 import { useLang } from "../../i18n";
+import { CaseStudy, hasCaseStudy } from "../casestudy/casestudy";
 
 const getProjectById = (id: string): ProjectData | undefined => {
   return projects.find((project) => project.id === id);
@@ -30,6 +31,11 @@ const Project = () => {
 
   if (!project) {
     notFound();
+  }
+
+  // Los proyectos con caso de estudio completo tienen su propia página
+  if (hasCaseStudy(project.id)) {
+    return <CaseStudy id={project.id} title={project.projectTitle} />;
   }
 
   const text = t.projects[project.id];
