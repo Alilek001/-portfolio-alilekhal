@@ -140,7 +140,7 @@ export const dictionary: Record<Lang, Dict> = {
       frontend: "Frontend:",
       backend: "Backend:",
       tools: "Herramientas:",
-      reactBasics: "React (nociones)",
+      reactBasics: "React y Next.js (nociones)",
     },
     contact: {
       title: "Contacto",
@@ -293,7 +293,7 @@ export const dictionary: Record<Lang, Dict> = {
       frontend: "Frontend:",
       backend: "Backend:",
       tools: "Tools:",
-      reactBasics: "React (basics)",
+      reactBasics: "React & Next.js (basics)",
     },
     contact: {
       title: "Contact",

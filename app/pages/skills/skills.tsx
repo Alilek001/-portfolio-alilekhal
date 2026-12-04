@@ -137,6 +137,7 @@ export const Skills: React.FC<SkillsProps> = ({ id }) => {
             <div className={styles.list__skills}>
               <div>HTML5</div>
               <div>CSS3</div>
+              <div>SCSS</div>
               <div>JavaScript</div>
               <div>TypeScript</div>
               <div>Angular</div>
@@ -156,6 +157,7 @@ export const Skills: React.FC<SkillsProps> = ({ id }) => {
               <div>API REST</div>
               <div>MySQL</div>
               <div>PostgreSQL</div>
+              <div>MariaDB</div>
             </div>
           </div>
           <div>
@@ -170,6 +172,7 @@ export const Skills: React.FC<SkillsProps> = ({ id }) => {
               <div>Linux</div>
               <div>VS Code</div>
               <div>XAMPP / Apache</div>
+              <div>Vercel / Render</div>
             </div>
           </div>
         </div>
