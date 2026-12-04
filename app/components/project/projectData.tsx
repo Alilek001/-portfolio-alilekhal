@@ -53,6 +53,7 @@ export const projects: ProjectData[] = [
     projectDate: "2026",
     projectLink: "https://github.com/Alilek001/ProReformasVLC",
     projectLinkName: "github.com/Alilek001/ProReformasVLC",
+    demoLink: "https://proreformas-demo.onrender.com/",
   },
   {
     id: "hotel-api",
@@ -63,6 +64,7 @@ export const projects: ProjectData[] = [
     projectDate: "2026",
     projectLink: "https://github.com/Alilek001/RESTful-API-Hotel",
     projectLinkName: "github.com/Alilek001/RESTful-API-Hotel",
+    demoLink: "https://hotel-api-ej0j.onrender.com/",
   },
   {
     id: "merienda",
@@ -73,5 +75,6 @@ export const projects: ProjectData[] = [
     projectDate: "2025",
     projectLink: "https://github.com/Alilek001/Minda-Pablo-Ali",
     projectLinkName: "github.com/Alilek001/Minda-Pablo-Ali",
+    demoLink: "https://alilek001.github.io/Minda-Pablo-Ali/",
   },
 ];

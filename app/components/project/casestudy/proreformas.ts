@@ -17,7 +17,7 @@ export const proreformas: Record<Lang, CaseStudyContent> = {
       { label: "Fechas", value: "Mar. – jun. 2026" },
       { label: "Estado", value: "Presentado al cliente" },
     ],
-    links: { code: CODE },
+    links: { demo: "https://proreformas-demo.onrender.com/", code: CODE, demoNote: "Demostración en Render con datos de ejemplo; no es la web oficial de la empresa. La primera carga puede tardar unos 30–50 segundos." },
     hero: { image: `${IMG}/index.webp`, alt: "Página de inicio de la web de ProReformasValencia", accent: "#6b7f5e" },
     sections: {
       problem: {
@@ -169,7 +169,7 @@ export const proreformas: Record<Lang, CaseStudyContent> = {
       { label: "Dates", value: "Mar – Jun 2026" },
       { label: "Status", value: "Presented to the client" },
     ],
-    links: { code: CODE },
+    links: { demo: "https://proreformas-demo.onrender.com/", code: CODE, demoNote: "Demo on Render with sample data; not the company's official site. The first load can take around 30–50 seconds." },
     hero: { image: `${IMG}/index.webp`, alt: "ProReformasValencia website home page", accent: "#6b7f5e" },
     sections: {
       problem: {

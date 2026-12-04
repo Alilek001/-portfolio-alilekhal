@@ -30,7 +30,7 @@ export const hotelApi: Record<Lang, CaseStudyContent> = {
       { label: "Fecha", value: "2026" },
       { label: "Estado", value: "Terminado. Se ejecuta en local con XAMPP." },
     ],
-    links: { code: "https://github.com/Alilek001/RESTful-API-Hotel" },
+    links: { demo: "https://hotel-api-ej0j.onrender.com/", code: "https://github.com/Alilek001/RESTful-API-Hotel", demoNote: "Demo en Render (plan gratuito): la primera carga puede tardar unos 30–50 segundos mientras el servidor arranca." },
     hero: { image: `${IMG}/index.webp`, alt: "Panel de reservas con totales y tabla de reservas", accent: "#c9a84c" },
     sections: {
       problem: {
@@ -173,7 +173,7 @@ export const hotelApi: Record<Lang, CaseStudyContent> = {
       { label: "Date", value: "2026" },
       { label: "Status", value: "Complete. Runs locally with XAMPP." },
     ],
-    links: { code: "https://github.com/Alilek001/RESTful-API-Hotel" },
+    links: { demo: "https://hotel-api-ej0j.onrender.com/", code: "https://github.com/Alilek001/RESTful-API-Hotel", demoNote: "Hosted on Render (free plan): the first load can take around 30–50 seconds while the server wakes up." },
     hero: { image: `${IMG}/index.webp`, alt: "Bookings dashboard with totals and the bookings table", accent: "#c9a84c" },
     sections: {
       problem: {
