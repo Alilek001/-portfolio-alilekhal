@@ -117,7 +117,7 @@ export const dictionary: Record<Lang, Dict> = {
         "resolver problemas",
         " reales con soluciones sencillas, útiles y bien pensadas.",
       ],
-      p1: "Cuento con formación en Desarrollo de Aplicaciones Web (DAW) en el IES Serra Perenxisa y Sistemas Microinformáticos y Redes (SMR). He desarrollado proyectos reales en equipo, como la web corporativa, panel de administración y módulo de presupuestos para ProReformasValencia, y por mi cuenta estoy construyendo PulseFit Pro, una plataforma para entrenadores con Angular, Laravel y Docker. También tengo experiencia en soporte y redes.",
+      p1: "Soy Técnico Superior en Desarrollo de Aplicaciones Web (DAW) por el IES Serra Perenxisa. He desarrollado proyectos reales en equipo, como la web corporativa, panel de administración y módulo de presupuestos para ProReformasValencia, y por mi cuenta estoy construyendo PulseFit Pro, una plataforma para entrenadores con Angular, Laravel y Docker.",
       p2: [
         "Me enfoco en el ",
         "desarrollo limpio y funcional,",
@@ -270,7 +270,7 @@ export const dictionary: Record<Lang, Dict> = {
         "solving real problems",
         " with simple, useful, and well-thought-out solutions.",
       ],
-      p1: "I have a solid background in Web Application Development (DAW) and IT Systems and Networks (SMR). I have collaborated on real-world projects, including a full corporate platform, admin panel, and quotation module for ProReformasValencia, and on my own I am building PulseFit Pro, a platform for personal trainers with Angular, Laravel and Docker. I also have hands-on IT support and networking experience.",
+      p1: "I hold a Higher Technical Diploma in Web Application Development (DAW) from IES Serra Perenxisa. I have collaborated on real-world projects, including a full corporate platform, admin panel, and quotation module for ProReformasValencia, and on my own I am building PulseFit Pro, a platform for personal trainers with Angular, Laravel and Docker.",
       p2: [
         "I focus on ",
         "clean, functional development,",
