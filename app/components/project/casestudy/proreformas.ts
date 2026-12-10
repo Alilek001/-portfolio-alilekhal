@@ -10,9 +10,9 @@ const CODE = "https://github.com/Alilek001/ProReformasVLC";
 export const proreformas: Record<Lang, CaseStudyContent> = {
   es: {
     lead:
-      "Web corporativa para una empresa de reformas de Valencia, hecha en equipo durante mis prácticas: web pública con servicios y proyectos, presupuestos online y un panel de administración para gestionarlo todo.",
+      "Web corporativa para una empresa de reformas de Valencia, hecha en equipo para la empresa: web pública con servicios y proyectos, presupuestos online y un panel de administración para gestionarlo todo.",
     facts: [
-      { label: "Tipo", value: "Prácticas en empresa · En equipo" },
+      { label: "Tipo", value: "Proyecto para empresa · En equipo" },
       { label: "Mi papel", value: "Diseño, sección de Proyectos y trabajo en el panel y los presupuestos" },
       { label: "Fechas", value: "Mar. – jun. 2026" },
       { label: "Estado", value: "Presentado al cliente" },
@@ -143,7 +143,7 @@ export const proreformas: Record<Lang, CaseStudyContent> = {
       },
       learned: {
         label: "Qué he aprendido",
-        title: "Lo que me llevo de estas prácticas",
+        title: "Lo que me llevo de este proyecto",
         items: [
           "Trabajar para un cliente real: escuchar lo que necesita, enseñar avances y ajustar.",
           "Analizar una web existente antes de rehacerla.",
@@ -162,9 +162,9 @@ export const proreformas: Record<Lang, CaseStudyContent> = {
 
   en: {
     lead:
-      "A corporate website for a renovation company in Valencia, built as a team during my internship: a public site with services and projects, online quotes and an admin panel to manage everything.",
+      "A corporate website for a renovation company in Valencia, built as a team for the company: a public site with services and projects, online quotes and an admin panel to manage everything.",
     facts: [
-      { label: "Type", value: "Internship · Team project" },
+      { label: "Type", value: "Company project · Team project" },
       { label: "My role", value: "Design, Projects section and work on the panel and quotes" },
       { label: "Dates", value: "Mar – Jun 2026" },
       { label: "Status", value: "Presented to the client" },
@@ -295,7 +295,7 @@ export const proreformas: Record<Lang, CaseStudyContent> = {
       },
       learned: {
         label: "What I learned",
-        title: "What I take away from this internship",
+        title: "What I take away from this project",
         items: [
           "Working for a real client: listening to what they need, showing progress and adjusting.",
           "Analysing an existing website before rebuilding it.",

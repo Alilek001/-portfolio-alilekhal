@@ -19,7 +19,7 @@ export interface CaseStudyContent {
   sections: {
     problem?: { label: string; title: string; text: string[]; questions?: string[] };
     idea?: { label: string; title: string; text: string; rules?: { name: string; rule: string }[]; note?: string };
-    /** En proyectos de equipo o prácticas: qué parte hice yo. */
+    /** En proyectos de equipo: qué parte hice yo. */
     role?: { label: string; title: string; text: string; items: string[] };
     features: { label: string; title: string; items: Feature[] };
     architecture: {

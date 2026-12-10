@@ -181,21 +181,21 @@ export const dictionary: Record<Lang, Dict> = {
       },
       proreformas: {
         imageAlt: "Portada del proyecto ProReformasValencia",
-        projectType: "Prácticas",
+        projectType: "Proyecto para empresa · En equipo",
         description:
           "Desarrollo en equipo de una web corporativa completa para ProReformasValencia, desde el diseño hasta el panel de administración.",
         descriptionTwo:
           "Diseñé y maqueté la primera versión con HTML y Tailwind CSS y desarrollé la sección de Proyectos (álbumes por categoría) en la web con Vue y en el panel con Laravel.",
         descriptionThree:
           "Junto a mi compañera trabajé en el panel de administración y en el módulo de presupuestos, que presentamos al cliente y valoró muy positivamente.",
-        cardType: "Prácticas",
+        cardType: "Proyecto para empresa",
         cardDescription:
           "Web corporativa completa desarrollada en equipo, con panel de administración y un módulo de presupuestos valorado muy positivamente por el cliente.",
-        moreType: "Prácticas",
+        moreType: "Proyecto para empresa",
         moreDescription: "Web corporativa con panel de administración.",
         pageTitle: "ProReformasValencia - Web corporativa | Ali Lekhal",
         pageDescription:
-          "Web corporativa con panel de administración y módulo de presupuestos, desarrollada en equipo durante mis prácticas como desarrollador web.",
+          "Web corporativa con panel de administración y módulo de presupuestos, desarrollada en equipo para una empresa de reformas de Valencia.",
       },
       "hotel-api": {
         imageAlt: "Panel de reservas de Hotel API",
@@ -334,21 +334,21 @@ export const dictionary: Record<Lang, Dict> = {
       },
       proreformas: {
         imageAlt: "Cover of the ProReformasValencia project",
-        projectType: "Internship",
+        projectType: "Company project · Team",
         description:
           "Team development of a complete corporate website for ProReformasValencia, from the design to the admin panel.",
         descriptionTwo:
           "I designed and built the first version in HTML and Tailwind CSS and developed the Projects section (albums by category) on the Vue site and in the Laravel panel.",
         descriptionThree:
           "Together with my teammate I worked on the admin panel and the quotes module, which we presented to the client and they rated very positively.",
-        cardType: "Internship",
+        cardType: "Company project",
         cardDescription:
           "Complete corporate website built as a team, with an admin panel and a quotation module the client rated very highly.",
-        moreType: "Internship",
+        moreType: "Company project",
         moreDescription: "Corporate website with an admin panel.",
         pageTitle: "ProReformasValencia - Corporate website | Ali Lekhal",
         pageDescription:
-          "Corporate website with an admin panel and quotation module, built as a team during my internship as a web developer.",
+          "Corporate website with an admin panel and quotation module, built as a team for a renovation company in Valencia.",
       },
       "hotel-api": {
         imageAlt: "Hotel API bookings dashboard",
