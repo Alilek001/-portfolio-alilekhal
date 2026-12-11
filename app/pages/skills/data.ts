@@ -21,25 +21,25 @@ export const rowData: RowData[] = [
   {
     colors: ["dark-blue", "brown", "red", "light-green"],
     widths: [25, 25, 25, 25],
-    skills: ["Vue.js", "TypeScript", "HTML", "Bootstrap"],
+    skills: ["Spring Boot", "TypeScript", "HTML", "JUnit"],
     direction: -1,
   },
   {
     colors: ["pink", "cream", "black", "grey"],
     widths: [30, 40, 30, 40],
-    skills: ["PHP", "", "MySQL", "PostgreSQL"],
+    skills: ["SQL", "", "MySQL", "PostgreSQL"],
     direction: 1,
   },
   {
     colors: ["dark-grey", "orange", "yellow", "teal"],
     widths: [60, 10, 20, 20],
-    skills: ["Laravel", "", "GitHub", ""],
+    skills: ["API REST", "", "GitHub", ""],
     direction: -1,
   },
   {
     colors: ["green", "cream", "light-green", "pink"],
     widths: [20, 30, 20, 30],
-    skills: ["", "Node.js", "", "Tailwind"],
+    skills: ["", "SCSS", "", "Tailwind"],
     direction: 1,
   },
 ];

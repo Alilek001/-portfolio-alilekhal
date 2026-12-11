@@ -13,7 +13,7 @@ export default function MetadataProvider({ seoTitle, seoDescription }: Props) {
       <meta name="author" content="Ali Lekhal Hanifi" />
       <meta
         name="keywords"
-        content="Ali Lekhal, Desarrollador Web, Web Developer, Valencia, Laravel, Angular, Vue.js, PHP, TypeScript, Docker, Full-Stack, Portfolio"
+        content="Ali Lekhal, Desarrollador Full-Stack, Desarrollador Java, Java Developer, Valencia, Java, Spring Boot, Angular, TypeScript, PostgreSQL, Docker, JUnit, Portfolio"
       />
       {/* Open Graph / LinkedIn / WhatsApp */}
       <meta property="og:type" content="website" />

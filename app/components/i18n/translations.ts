@@ -58,6 +58,7 @@ export interface Dict {
     frontend: string;
     backend: string;
     tools: string;
+    others: string;
     reactBasics: string;
   };
   contact: {
@@ -81,7 +82,7 @@ export const dictionary: Record<Lang, Dict> = {
     htmlLang: "es",
     metaTitle: "Ali Lekhal Hanifi | Desarrollador web",
     metaDescription:
-      "Portfolio de Ali Lekhal Hanifi, desarrollador web en Valencia: Laravel, Angular, Vue, PHP, TypeScript y Docker.",
+      "Portfolio de Ali Lekhal Hanifi, desarrollador full-stack en Valencia: Java, Spring Boot, Angular, TypeScript, PostgreSQL y Docker.",
     toggleLabel: "EN",
     toggleAria: "Cambiar el idioma a inglés",
     nav: {
@@ -97,7 +98,7 @@ export const dictionary: Record<Lang, Dict> = {
     hero: {
       available: "Disponible para incorporarme como desarrollador web",
       location: "Torrent, Valencia",
-      tagline: "Desarrollador web full-stack",
+      tagline: "Full-stack · Java · Spring Boot · Angular",
       role: "Desarrollador web",
       city: "Valencia",
       scroll: "(desliza para ver más)",
@@ -117,7 +118,7 @@ export const dictionary: Record<Lang, Dict> = {
         "resolver problemas",
         " reales con soluciones sencillas, útiles y bien pensadas.",
       ],
-      p1: "Soy Técnico Superior en Desarrollo de Aplicaciones Web (DAW) por el IES Serra Perenxisa. He desarrollado proyectos reales en equipo, como la web corporativa, panel de administración y módulo de presupuestos para ProReformasValencia, y por mi cuenta estoy construyendo PulseFit Pro, una plataforma para entrenadores con Angular, Laravel y Docker.",
+      p1: "Soy Técnico Superior en Desarrollo de Aplicaciones Web (DAW) por el IES Serra Perenxisa. He desarrollado proyectos reales en equipo, como la web corporativa, panel de administración y módulo de presupuestos para ProReformasValencia, y por mi cuenta estoy construyendo PulseFit Pro, una plataforma para entrenadores con Angular, Laravel y Docker. Mi stack principal es Java, Spring Boot y Angular, con TypeScript, PostgreSQL, Docker y JUnit.",
       p2: [
         "Me enfoco en el ",
         "desarrollo limpio y funcional,",
@@ -141,6 +142,7 @@ export const dictionary: Record<Lang, Dict> = {
       backend: "Backend:",
       tools: "Herramientas:",
       reactBasics: "React y Next.js (nociones)",
+      others: "Otras:",
     },
     contact: {
       title: "Contacto",
@@ -234,7 +236,7 @@ export const dictionary: Record<Lang, Dict> = {
     htmlLang: "en",
     metaTitle: "Ali Lekhal Hanifi | Web Developer",
     metaDescription:
-      "Portfolio of Ali Lekhal Hanifi, web developer in Valencia, Spain: Laravel, Angular, Vue, PHP, TypeScript and Docker.",
+      "Portfolio of Ali Lekhal Hanifi, full-stack developer in Valencia, Spain: Java, Spring Boot, Angular, TypeScript, PostgreSQL and Docker.",
     toggleLabel: "ES",
     toggleAria: "Switch the language to Spanish",
     nav: {
@@ -250,7 +252,7 @@ export const dictionary: Record<Lang, Dict> = {
     hero: {
       available: "Available to join as a web developer",
       location: "Torrent, Valencia",
-      tagline: "Full-stack Web Developer",
+      tagline: "Full-stack · Java · Spring Boot · Angular",
       role: "Web developer",
       city: "Valencia",
       scroll: "(scroll down for more)",
@@ -270,7 +272,7 @@ export const dictionary: Record<Lang, Dict> = {
         "solving real problems",
         " with simple, useful, and well-thought-out solutions.",
       ],
-      p1: "I hold a Higher Technical Diploma in Web Application Development (DAW) from IES Serra Perenxisa. I have collaborated on real-world projects, including a full corporate platform, admin panel, and quotation module for ProReformasValencia, and on my own I am building PulseFit Pro, a platform for personal trainers with Angular, Laravel and Docker.",
+      p1: "I hold a Higher Technical Diploma in Web Application Development (DAW) from IES Serra Perenxisa. I have collaborated on real-world projects, including a full corporate platform, admin panel, and quotation module for ProReformasValencia, and on my own I am building PulseFit Pro, a platform for personal trainers with Angular, Laravel and Docker. My main stack is Java, Spring Boot and Angular, with TypeScript, PostgreSQL, Docker and JUnit.",
       p2: [
         "I focus on ",
         "clean, functional development,",
@@ -294,6 +296,7 @@ export const dictionary: Record<Lang, Dict> = {
       backend: "Backend:",
       tools: "Tools:",
       reactBasics: "React & Next.js (basics)",
+      others: "Other:",
     },
     contact: {
       title: "Contact",

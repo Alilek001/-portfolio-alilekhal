@@ -133,46 +133,46 @@ export const Skills: React.FC<SkillsProps> = ({ id }) => {
       >
         <div className={styles.readable__flex}>
           <div>
-            <div className={styles.readable__category}>{t.skills.frontend}</div>
+            <div className={styles.readable__category}>{t.skills.backend}</div>
             <div className={styles.list__skills}>
-              <div>HTML5</div>
-              <div>CSS3</div>
-              <div>SCSS</div>
-              <div>JavaScript</div>
-              <div>TypeScript</div>
-              <div>Angular</div>
-              <div>Vue.js</div>
-              <div>Tailwind CSS</div>
-              <div>Bootstrap</div>
-              <div>{t.skills.reactBasics}</div>
+              <div>Java</div>
+              <div>Spring Boot</div>
+              <div>API REST</div>
+              <div>PostgreSQL</div>
+              <div>SQL</div>
+              <div>MySQL / MariaDB</div>
             </div>
           </div>
           <div>
-            <div className={styles.readable__category}>{t.skills.backend}</div>
+            <div className={styles.readable__category}>{t.skills.frontend}</div>
             <div className={styles.list__skills}>
-              <div>PHP</div>
-              <div>Laravel</div>
-              <div>Node.js</div>
-              <div>Java</div>
-              <div>API REST</div>
-              <div>MySQL</div>
-              <div>PostgreSQL</div>
-              <div>MariaDB</div>
+              <div>Angular</div>
+              <div>TypeScript</div>
+              <div>JavaScript</div>
+              <div>HTML5</div>
+              <div>CSS3 / SCSS</div>
+              <div>Tailwind CSS</div>
             </div>
           </div>
           <div>
             <div className={styles.readable__category}>{t.skills.tools}</div>
             <div className={styles.list__skills}>
-              <div>Git</div>
-              <div>GitHub</div>
+              <div>Git / GitHub</div>
               <div>Docker / Compose</div>
+              <div>JUnit</div>
               <div>GitHub Actions</div>
               <div>Nginx</div>
-              <div>PHPUnit / Vitest</div>
               <div>Linux</div>
-              <div>VS Code</div>
-              <div>XAMPP / Apache</div>
-              <div>Vercel / Render</div>
+            </div>
+          </div>
+          <div>
+            <div className={styles.readable__category}>{t.skills.others}</div>
+            <div className={styles.list__skills}>
+              <div>PHP / Laravel</div>
+              <div>Vue.js</div>
+              <div>Node.js</div>
+              <div>Bootstrap</div>
+              <div>{t.skills.reactBasics}</div>
             </div>
           </div>
         </div>
